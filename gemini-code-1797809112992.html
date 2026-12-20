@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azbeel — Electronic Press Kit (EPK)</title>
+  <style>
+    :root {
+      --bg: #111215;
+      --surface: #181a20;
+      --surface-soft: #1f222a;
+      --text: #f3f4f6;
+      --muted: #a1a7b3;
+      --border: #2c303a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px;
+    }
+
+    .epk-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    header {
+      padding: 36px 32px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #1b1e26 0%, var(--surface) 100%);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    h1 { font-size: 36px; font-weight: 700; margin-bottom: 8px; }
+    .headline { font-size: 16px; color: var(--muted); }
+    main { padding: 32px; }
+    section { margin-bottom: 32px; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p { margin-bottom: 12px; }
+
+    .placeholder {
+      color: #cbd5e1;
+      background: var(--surface-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.92em;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .card-title { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+    .card-text { font-size: 14px; color: var(--muted); margin-bottom: 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+
+    footer {
+      padding: 20px 32px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media print {
+      body { background: #ffffff; color: #111111; padding: 0; font-size: 12pt; }
+      .epk-container { max-width: 100%; background: #ffffff; border: none; border-radius: 0; }
+      header, main, footer { padding-left: 0; padding-right: 0; background: #ffffff; }
+      h2 { border-bottom: 1px solid #cccccc; page-break-after: avoid; }
+      section, .card { page-break-inside: avoid; }
+      p, .headline, .card-text, .tag, li, footer { color: #111111; }
+      .placeholder, .card { background: #f5f5f5; color: #111111; border: 1px solid #d4d4d4; }
+    }
+  </style>
+</head>
+<body>
+  <div class="epk-container">
+    <header>
+      <div class="tag">Electronic Press Kit — PT / EN</div>
+      <h1>Azbeel</h1>
+      <p class="headline">
+        <span class="placeholder">[Estilo principal]</span> — <span class="placeholder">[Cidade/País]</span>
+      </p>
+    </header>
+
+    <main>
+      <section id="bio-pt">
+        <h2>Biografia (PT)</h2>
+        <p>
+          <strong>Azbeel</strong> é um produtor e DJ <span class="placeholder">[de/em Cidade/País]</span> focado em
+          <span class="placeholder">[sonoridade ou estética]</span>, com identidade marcada por
+          <span class="placeholder">[elemento distintivo]</span>.
+        </p>
+        <p>
+          Entre os destaques estão <span class="placeholder">[lançamento, EP, remix ou set]</span>, com apoio de
+          <span class="placeholder">[artistas, rádios ou selos confirmados]</span> e apresentações em
+          <span class="placeholder">[clubes, eventos ou ambientes]</span>.
+        </p>
+      </section>
+
+      <section id="bio-en">
+        <h2>Biography (EN)</h2>
+        <p>
+          <strong>Azbeel</strong> is a <span class="placeholder">[City/Country]</span>-based producer and DJ focused on
+          <span class="placeholder">[sound or aesthetic]</span>, shaped by
+          <span class="placeholder">[signature element]</span>.
+        </p>
+        <p>
+          Highlights include <span class="placeholder">[release, EP, remix, or set]</span>, with support from
+          <span class="placeholder">[verified artists, radio shows, or labels]</span> and sets across
+          <span class="placeholder">[clubs, events, or settings]</span>.
+        </p>
+      </section>
+
+      <section id="highlights-media">
+        <h2>Áudio, Vídeo &amp; Press Assets</h2>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">Áudio &amp; Sets / Audio &amp; Mixes</div>
+            <p class="card-text"><span class="placeholder">[Link SoundCloud / Beatport / Bandcamp]</span></p>
+          </div>
+          <div class="card">
+            <div class="card-title">Vídeos / Live &amp; Visuals</div>
+            <p class="card-text"><span class="placeholder">[Link YouTube / Vimeo]</span></p>
+          </div>
+          <div class="card">
+            <div class="card-title">Press Photos &amp; Logo</div>
+            <p class="card-text"><span class="placeholder">[Link Drive / Dropbox / WeTransfer]</span></p>
+          </div>
+          <div class="card">
+            <div class="card-title">Agenda / Gigs</div>
+            <p class="card-text"><span class="placeholder">[Datas ou "Disponível para datas"]</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact-vip">
+        <h2>Contacto, Redes &amp; Lista VIP</h2>
+        <ul>
+          <li><strong>Booking / Management:</strong> <span class="placeholder">[booking@dominio.com]</span></li>
+          <li><strong>Promo / Imprensa (Press):</strong> <span class="placeholder">[promo@dominio.com]</span></li>
+          <li><strong>Redes Sociais / Links:</strong> <span class="placeholder">[Instagram / SoundCloud / RA / Linktree]</span></li>
+          <li><strong>Lista VIP:</strong> <span class="placeholder">[Link do formulário ou instrução para sets, faixas e novidades]</span></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <span>Azbeel — Press Kit</span>
+      <span><span class="placeholder">[Atualizado em Mês/Ano]</span></span>
+    </footer>
+  </div>
+</body>
+</html>
